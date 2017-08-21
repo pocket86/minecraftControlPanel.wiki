@@ -22,7 +22,9 @@ To ensure there are no issues, we need to issue the following command for Git:
 
 Now to run BuildTools:
 
-`java -jar BuildTools.jar`
+`java -jar BuildTools.jar --rev latest`
+
+This will generate the .jar files we need using the latest version.
 
 Note: It is possible this will fail due to permissions. Do __NOT__ use `sudo` to resolve this issue. Create a new user for minecraft and make sure that user has the correct permissions for the directory in which you want to run BuildTools.
 
